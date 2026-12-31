@@ -1,11 +1,11 @@
 {
- "built_utc": "2026-12-30T06:54:45Z",
+ "built_utc": "2026-12-31T06:56:52Z",
  "window_days": 43,
- "first_day": "2026-11-18",
- "last_day": "2026-12-30",
- "samples_replayed": 4159,
- "locations_seen": 96010,
- "locations_published": 91105,
- "avg_occupancy_pct": 33.2,
- "stale_flagged": 38378
+ "first_day": "2026-11-19",
+ "last_day": "2026-12-31",
+ "samples_replayed": 4162,
+ "locations_seen": 96021,
+ "locations_published": 91055,
+ "avg_occupancy_pct": 33.1,
+ "stale_flagged": 38900
 }
